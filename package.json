@@ -1,0 +1,12 @@
+{
+  "nome": "zapblast-worker",
+  "versão": "1.0.0",
+  "tipo": "módulo",
+  "principal": "worker.js",
+  "scripts": { "start": "node worker.js" },
+  "dependências": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "node-fetch": "^3.3.2"
+  }
+}
